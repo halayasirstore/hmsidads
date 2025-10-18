@@ -1,0 +1,23 @@
+{
+  "app_config": {
+    "app_name": "English Learning App",
+    "app_version": "1.0.0",
+    "config_version": "1",
+    "last_updated": "2024-01-15T10:00:00Z"
+  },
+
+  "ads_enabled": true,
+  "ads_test_mode": true,
+
+  "ad_networks": {
+    "huawei": {
+      "enabled": true,
+      "priority": 5,
+      "app_id": "test",
+      "banner_ad_unit_id": "testw6vs28auh3",
+      "interstitial_ad_unit_id": "testb4znbuh3n2",
+      "rewarded_ad_unit_id": "testx9dtjwj8hp",
+      "native_ad_unit_id": "testy63c3lfohe"
+    }
+  }
+}
